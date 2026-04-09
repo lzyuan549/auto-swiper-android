@@ -1,0 +1,36 @@
+﻿*.iml
+.DS_Store
+*.log
+
+# Local configuration
+local.properties
+
+# Gradle and Kotlin
+.gradle/
+.gradle-home/
+.gradle-tmp/
+.kotlin/
+build/
+**/build/
+
+# Android Studio / IntelliJ
+.idea/
+
+# Native build outputs
+.externalNativeBuild/
+.cxx/
+
+# Generated captures and packaged artifacts
+captures/
+*.apk
+*.aab
+*.ap_
+
+# Signing files and secrets
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Local tooling
+.claude/

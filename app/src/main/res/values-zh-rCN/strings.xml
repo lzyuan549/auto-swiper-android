@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">自动滑屏</string>
+    <string name="accessibility_service_description">自动滑屏会执行自动滑动手势，用于浏览内容、保持应用活跃或辅助测试。服务会使用随机化的滑动轨迹和时间间隔来模拟更自然的用户行为。\n\n需要的权限：\n• 执行手势 - 用于执行滑动操作\n• 观察屏幕内容 - 确保功能正常运行\n\n隐私说明：本服务不会收集或传输任何数据。所有操作均在您的设备本地完成。</string>
+
+    <!-- Permission Card -->
+    <string name="accessibility_permission">无障碍权限</string>
+    <string name="service_enabled_message">服务已启用，可以开始使用</string>
+    <string name="service_disabled_message">请先启用无障碍服务后再使用自动滑屏</string>
+    <string name="open_accessibility_settings">打开无障碍设置</string>
+
+    <!-- Interval Settings Card -->
+    <string name="swipe_interval_settings">滑动间隔设置</string>
+    <string name="min_seconds">最小值（秒）</string>
+    <string name="max_seconds">最大值（秒）</string>
+    <string name="timer_exit_title">定时退出</string>
+    <string name="timer_exit_description">倒计时结束后停止自动滑屏并关闭应用界面</string>
+    <string name="timer_duration_minutes">运行时长（分钟）</string>
+    <string name="timer_duration_hint">点击开始自动滑屏后才开始倒计时</string>
+    <string name="save_settings">保存设置</string>
+    <string name="settings_saved_successfully">设置保存成功</string>
+
+    <!-- Service Status Card -->
+    <string name="service_status">服务状态</string>
+    <string name="status_enabled">已启用</string>
+    <string name="status_disabled">已禁用</string>
+    <string name="auto_swipe">自动滑屏</string>
+    <string name="status_active">运行中</string>
+    <string name="status_stopped">已停止</string>
+    <string name="swipes_performed">已执行滑动次数</string>
+    <string name="interval_range">间隔范围</string>
+    <string name="remaining_time">剩余时间</string>
+    <string name="minutes">分钟</string>
+    <string name="seconds">秒</string>
+
+    <!-- Control Buttons -->
+    <string name="stop_auto_swipe">停止自动滑屏</string>
+    <string name="start_auto_swipe">开始自动滑屏</string>
+    <string name="reset_swipe_count">重置滑动计数</string>
+
+    <!-- Info Card -->
+    <string name="how_it_works">工作原理</string>
+    <string name="how_it_works_content">• 随机滑动位置降低被检测风险\n• 贝塞尔曲线模拟自然手指移动\n• 可调节的随机间隔\n• 可在任意应用中工作\n• 前台服务确保更稳定运行</string>
+
+    <!-- Error Screen -->
+    <string name="initialization_error">初始化错误</string>
+    <string name="initialization_error_message">应用初始化失败，请查看日志了解详情。</string>
+
+    <!-- Validation Messages -->
+    <string name="validation_min_interval">最小间隔必须至少为1秒</string>
+    <string name="validation_max_greater">最大间隔必须大于最小间隔</string>
+    <string name="validation_max_limit">最大间隔不应超过300秒（5分钟）</string>
+    <string name="validation_narrow_range">间隔范围过窄，建议适当增大以获得更好的随机化效果</string>
+    <string name="validation_timer_min_duration">定时时长至少要为1分钟</string>
+    <string name="validation_timer_max_duration">定时时长不能超过1440分钟（24小时）</string>
+
+    <!-- Notifications -->
+    <string name="foreground_channel_name">自动滑屏服务</string>
+    <string name="foreground_channel_description">保持自动滑屏服务在后台运行</string>
+    <string name="timer_timeout_notification_title">定时结束</string>
+    <string name="timer_timeout_message">倒计时已结束，自动滑屏已停止，应用即将退出。</string>
+</resources>
