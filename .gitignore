@@ -34,3 +34,6 @@ signing.properties
 
 # Local tooling
 .claude/
+# Local agent instructions
+/AGENTS.md
+
